@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 console.log("Any vs Unknow");
 //ANY
 // function test(name: any) {}
@@ -11,3 +9,4 @@ let name2 = "canhsatnhi";
 if (typeof name2 === "string") {
     name2.toUpperCase();
 }
+export {};

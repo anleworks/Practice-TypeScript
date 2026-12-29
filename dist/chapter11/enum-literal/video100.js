@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 console.log("Enum and Literal Type");
 const user = "USER";
 const admin = "ADMIN";
@@ -13,3 +11,4 @@ var RoleEnum;
     RoleEnum[RoleEnum["SUPERADMIN"] = 2] = "SUPERADMIN";
 })(RoleEnum || (RoleEnum = {}));
 const myRole = RoleEnum.ADMIN;
+export {};

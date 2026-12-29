@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 console.log("Tính đóng gói ");
 class Cat {
     //setter
@@ -21,3 +19,4 @@ class Cat {
 const myCat = new Cat("Lion", 3);
 const a = myCat.age; // get
 myCat.age = 5; //set
+export {};

@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 console.log("Practice Interface");
 const sv1 = {
     name: "tr",
@@ -10,3 +8,4 @@ const sv1 = {
         console.log("i'm student");
     },
 };
+export {};

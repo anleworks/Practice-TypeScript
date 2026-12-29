@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 console.log("Interface vs Implements");
 class Person {
 }
@@ -16,3 +14,4 @@ class LapTrinhVien extends NhanVien {
     }
 }
 const p1 = new LapTrinhVien("typescript", "an", 3);
+export {};

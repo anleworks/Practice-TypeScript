@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 console.log("Inheritance ");
 class Parent {
     aHouse() {
@@ -14,6 +12,7 @@ class Child extends Parent {
 }
 const kid1 = new Child();
 kid1.aHouse();
+export {};
 // 1 . Cha - Con
 // Animal - Dog
 // Person - Student
