@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 console.log("Practice Fetch API with TypeScript");
 const tbody = document.querySelector("#blog-data tbody");
 const fetchData = async () => {
@@ -61,3 +59,4 @@ tbody?.addEventListener("click", async (e) => {
     }
 });
 fetchData();
+export {};

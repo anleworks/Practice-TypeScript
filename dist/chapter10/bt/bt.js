@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 console.log("Bai tap Lab 06");
 const sv1 = {
     id: 1,
@@ -30,3 +28,4 @@ const registerStudentToCourse = (student, course) => {
 registerStudentToCourse(sv1, course);
 registerStudentToCourse(sv2, course);
 console.log(course);
+export {};

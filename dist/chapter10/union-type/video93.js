@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 console.log("Union Type");
 //union
 let username = "hinhsunhi@gmail.com";
@@ -11,3 +9,4 @@ const printUsername = (username) => {
     }
 };
 printUsername("vuavanhdai");
+export {};

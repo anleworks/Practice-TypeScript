@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 console.log("Object Type");
 //optinal
 const sv1 = {
@@ -21,3 +19,4 @@ const printInfor = (people) => {
     console.log("Your name: ", people.name);
 };
 printInfor(person);
+export {};

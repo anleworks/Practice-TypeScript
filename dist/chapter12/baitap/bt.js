@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 // Abstract Class (Lớp trừu tượng)
 class User {
     constructor(name, email, role) {
@@ -61,3 +59,4 @@ myStu.enroll("Laptrinh C");
 myStu.enroll("Laptrinh Java");
 console.log(myStu);
 showUserInfo(myStu);
+export {};

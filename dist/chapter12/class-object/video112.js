@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 console.log("Class And Object ");
 //Class : Dinh nghia tong quat
 class Lion {
@@ -17,3 +15,4 @@ const lion2 = new Lion();
 lion1.color = "white";
 lion1.name = "bakan";
 lion1.sleep();
+export {};

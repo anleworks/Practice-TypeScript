@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 console.log("Video 113 Field and Methods");
 class SinhVien {
     // Method : Hành vi
@@ -19,3 +17,4 @@ sv2.name = "Upin";
 sv2.id = 2;
 console.log(sv2);
 sv2.sleep();
+export {};
